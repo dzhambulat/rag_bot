@@ -1,0 +1,6 @@
+langchain
+aiogram
+python-dotenv 
+langchain-community
+langchain-openai
+faiss-cpu
